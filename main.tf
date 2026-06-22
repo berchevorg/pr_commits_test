@@ -9,6 +9,6 @@ resource "random_pet" "name2" {
 }
 
 resource "random_pet" "name3" {
- length    = "44"
+ length    = "4"
  separator = "-"
 }
